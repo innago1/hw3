@@ -34,3 +34,7 @@ wheels/
 *~
 # Jupyter Notebook
 .ipynb_checkpoints/
+
+# Папки Visual Studio / VS Code Solution (эти файлы должны быть исключены)
+.vs/
+*.slnx
